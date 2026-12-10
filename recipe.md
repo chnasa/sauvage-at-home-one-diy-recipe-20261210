@@ -48,11 +48,15 @@ and vanilla anchor a warm, woody-amber base that lasts on skin.
 ## Mixing order — base first
 
 1. Base first: put the ambroxan crystals (0.67 g) and vanilla absolute
-   (0.68 g) in the amber bottle. Add 5.00 g of the perfumer's alcohol and stir
-   until the ambroxan crystals are fully dissolved — no grains left. That
-   5.00 g is part of the 25.50 g of alcohol for the whole batch, not extra
-   on top of it. This is the step that makes the base smooth instead of
-   gritty.
+   (0.68 g) in the amber bottle. Warm 5.00 g of the perfumer's alcohol first:
+   stand the closed alcohol bottle in a bowl of warm water at about 40°C
+   for a few minutes — never heat alcohol over a direct flame or on a stove,
+   it is highly flammable. Pour the warmed alcohol over the crystals and
+   stir until the ambroxan is fully dissolved — no grains left. Let the
+   bottle cool back to room temperature before you move on to the heart
+   notes. That 5.00 g is part of the 25.50 g of alcohol for the whole batch,
+   not extra on top of it. This is the step that makes the base smooth
+   instead of gritty.
 2. Heart next: add lavender (0.90 g), Sichuan pepper (0.45 g) and star anise
    (0.45 g). Stir for 30 seconds.
 3. Top last: add Calabrian bergamot (1.35 g). Stir for 30 seconds. Bergamot
@@ -72,9 +76,10 @@ and vanilla anchor a warm, woody-amber base that lasts on skin.
 
 ## Dilution — to 15.0% EDP
 
-- Weigh 20.50 g more perfumer's alcohol 96% into the filtered concentrate
-  (4.50 g) — the other 5.00 g of alcohol went in at mixing step 1 to
-  dissolve the ambroxan. Stir gently for 30 seconds.
+- Weigh 20.50 g more perfumer's alcohol 96% into the filtered mixture
+  (9.50 g: 4.50 g concentrate + 5.00 g alcohol) — the other 5.00 g of
+  alcohol went in at mixing step 1 to dissolve the ambroxan. Stir gently
+  for 30 seconds.
 - Check: 4.50 g concentrate + 5.00 g alcohol (step 1) + 20.50 g alcohol
   (now) = 30.00 g, and 4.50 / 30.00 = 15.0% EDP.
 - Rest 48 hours in the capped spray bottle, cool and dark, before first use.
