@@ -49,8 +49,10 @@ and vanilla anchor a warm, woody-amber base that lasts on skin.
 
 1. Base first: put the ambroxan crystals (0.67 g) and vanilla absolute
    (0.68 g) in the amber bottle. Add 5.00 g of the perfumer's alcohol and stir
-   until the ambroxan crystals are fully dissolved — no grains left. This is
-   the step that makes the base smooth instead of gritty.
+   until the ambroxan crystals are fully dissolved — no grains left. That
+   5.00 g is part of the 25.50 g of alcohol for the whole batch, not extra
+   on top of it. This is the step that makes the base smooth instead of
+   gritty.
 2. Heart next: add lavender (0.90 g), Sichuan pepper (0.45 g) and star anise
    (0.45 g). Stir for 30 seconds.
 3. Top last: add Calabrian bergamot (1.35 g). Stir for 30 seconds. Bergamot
@@ -70,12 +72,24 @@ and vanilla anchor a warm, woody-amber base that lasts on skin.
 
 ## Dilution — to 15.0% EDP
 
-- Weigh 25.50 g of perfumer's alcohol 96% into the filtered concentrate
-  (4.50 g). Stir gently for 30 seconds.
-- Check: 4.50 g concentrate + 25.50 g alcohol = 30.00 g at 15.0% EDP.
+- Weigh 20.50 g more perfumer's alcohol 96% into the filtered concentrate
+  (4.50 g) — the other 5.00 g of alcohol went in at mixing step 1 to
+  dissolve the ambroxan. Stir gently for 30 seconds.
+- Check: 4.50 g concentrate + 5.00 g alcohol (step 1) + 20.50 g alcohol
+  (now) = 30.00 g, and 4.50 / 30.00 = 15.0% EDP.
 - Rest 48 hours in the capped spray bottle, cool and dark, before first use.
   The two days of rest let the alcohol edge soften and the notes marry.
 - Spray once on skin, not on clothes, for the first wear.
+
+## Skin test — pick your strength
+
+- After the 48-hour rest, take 1.00 g of the finished 15% EDP into a small
+  labelled vial and add 0.33 g of perfumer's alcohol: 1.00 g + 0.33 g =
+  1.33 g of sample at 11.28% (0.15 g concentrate / 1.33 g = 11.28%).
+- Spray the 15% once on one forearm and the 11.28% sample once on the
+  other, at the same time. Note the hour each side fades, then wear daily
+  whichever strength lasted long enough without overpowering — the batch
+  recipe itself stays 15.0% EDP either way.
 
 ## Safety — read before you start
 
